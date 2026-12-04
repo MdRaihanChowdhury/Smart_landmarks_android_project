@@ -197,7 +197,7 @@ SharedPreferences is used for:
 - Visit activity history
 - Recently Deleted landmark records
 
-**Offline limitation:** Landmark information and cached images can remain available locally, but OpenStreetMap map tiles are not currently cached for offline map viewing. Network connectivity is required to load new map tiles.
+**Offline limitation: Previously loaded OpenStreetMap tiles may remain visible when available in the local cache. However, new map areas or tiles that have not been cached require an internet connection. Landmark information and cached images remain available locally when possible.
 
 ---
 
