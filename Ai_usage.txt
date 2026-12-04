@@ -1,0 +1,72 @@
+============================================================
+           AI USAGE DECLARATION
+============================================================
+
+Name: Md. Raihan Chowdhury
+Student ID: 21201796
+Assignment: Smart Geo-Tagged Landmarks
+Date: 04 December 2026
+
+------------------------------------------------------------
+1. AI TOOLS USED (check all that apply)
+------------------------------------------------------------
+[ ] None
+[x] ChatGPT
+[ ] GitHub Copilot
+[ ] Google Gemini
+[ ] Claude
+[ ] Cursor
+[ ] Other: ________________
+
+------------------------------------------------------------
+2. PURPOSE OF AI USE (check all that apply)
+------------------------------------------------------------
+[x] Learning/understanding concepts
+[x] Debugging my code
+[x] Generating code snippets
+[x] Writing text content
+[ ] Design/styling ideas
+[ ] Image generation
+[ ] Other: ________________
+
+------------------------------------------------------------
+3. DESCRIPTION OF AI USE
+------------------------------------------------------------
+
+ChatGPT was used as an AI-assisted development tool throughout the development of this project.
+
+It helped me understand Flutter and Dart concepts, work with REST API integration, implement GPS-based location features, and troubleshoot development errors.
+
+I also used ChatGPT for guidance on implementing map functionality, landmark creation and management, visit tracking, activity history, local data caching, offline visit queuing, and background synchronization using WorkManager.
+
+AI assistance was also used to review code, suggest improvements, prepare debugging steps, and organize project documentation.
+
+I reviewed, integrated, modified, and manually tested the implementation during development.
+
+------------------------------------------------------------
+4. AI-ASSISTED SECTIONS
+------------------------------------------------------------
+
+File: lib/services/api_service.dart
+Section: REST API integration, landmark CRUD operations, and visit/job-status requests.
+
+File: lib/screens/landmark_details_screen.dart
+Section: GPS-based visit submission, job status handling, and offline visit queuing.
+
+File: lib/services/background_sync_service.dart
+Section: Background synchronization of pending offline visits and activity history updates.
+
+------------------------------------------------------------
+5. DECLARATION
+------------------------------------------------------------
+
+I declare that:
+- This disclosure is complete and accurate
+- I understand all code in my submission
+- I can explain and modify my work if asked
+- I take full responsibility for my submission
+
+Signature: _______________________
+Date: ___________________________
+
+============================================================
